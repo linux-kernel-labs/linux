@@ -25,7 +25,7 @@ Computers, University POLITEHNICA of Bucharest.
 You can get the latest version at http://github.com/linux-kernel-labs.
 
 To get started build the documentation from the sources after
-installing docker-compose on you host:
+installing docker-compose on your host:
 
 .. code-block:: c
 
